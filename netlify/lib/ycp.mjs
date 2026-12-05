@@ -6,7 +6,7 @@ export const CURRENCY = 'MAD';
 
 export const OFFERS = {
   appel: { label: 'Prise de contact 1 h', amount: 60000 },
-  accompagnement: { label: 'Accompagnement 4 séances + Formation Healing', amount: 340000 },
+  accompagnement: { label: 'Accompagnement 4 séances', amount: 280000 },
 };
 
 // L'identifiant de commande commence par la formule : "appel-<uuid>".
