@@ -1,11 +1,11 @@
 // Réglages partagés des fonctions YouCan Pay.
 // Les prix sont fixés ici, côté serveur : le navigateur ne peut pas les modifier.
-// Montants en centimes : 50000 = 500,00 MAD.
+// Montants en centimes : 60000 = 600,00 MAD.
 
 export const CURRENCY = 'MAD';
 
 export const OFFERS = {
-  appel: { label: 'Prise de contact 1 h', amount: 50000 },
+  appel: { label: 'Prise de contact 1 h', amount: 60000 },
   accompagnement: { label: 'Accompagnement 4 séances + Formation Healing', amount: 340000 },
 };
 
